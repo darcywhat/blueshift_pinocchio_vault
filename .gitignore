@@ -1,0 +1,47 @@
+.anchor
+.DS_Store
+target
+/target
+**/*.rs.bk
+node_modules
+test-ledger
+.yarn
+
+# Pinocchio 相关
+pinocchio/
+
+# IDE 和编辑器
+.idea/
+*.iml
+.vscode/settings.json
+.classpath
+.project
+.settings/
+
+# 编译输出
+dist/
+build/
+out/
+*.class
+*.jar
+*.war
+*.ear
+
+# 日志和临时文件
+*.log
+logs/
+tmp/
+*.tmp
+*.swp
+*.swo
+*~
+
+# 操作系统文件
+Thumbs.db
+desktop.ini
+
+# 本地配置（敏感信息）
+.env
+.env.local
+config.local.js
+application-local.properties
